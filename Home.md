@@ -1,2 +1,2 @@
-Welcome to the muimui wiki!
-We are going to disrupt the urban space
+Welcome to the MuiMui Project!
+We are going to disrupt the urban space. Open Design, Open Source, Free Software, Open Hardware and Open Data for Public Spaces in Cities.
